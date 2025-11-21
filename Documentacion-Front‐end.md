@@ -16,13 +16,6 @@ ng new artrider-front
 <br>  
 
 [Pages](https://github.com/emilioone05/ARTRIDER-INGXWEB/wiki/Pages)   
-
-<br>  
-
-## Services
-  
-<br>  
-
 [Services](https://github.com/emilioone05/ARTRIDER-INGXWEB/wiki/Services)  
 
 <img width="347" height="229" alt="image" src="https://github.com/user-attachments/assets/70a94367-71f1-4c49-9b3b-6bd9b9b96124" />  

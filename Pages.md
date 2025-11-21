@@ -212,7 +212,8 @@ export class LoginComponent {
 ```  
 El login se va a encargar de validar y gestionar tanto el correo como la contraseña mediante el AuthService hacia firebase donde si es exitoso lo va redirigir hacia el HOME  
 ## Home.ts
-<br>
+<br>  
+  
 ```java
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';

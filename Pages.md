@@ -5,7 +5,7 @@ Esta carpeta esta estructurizada por el login el register y el home, los cuales 
 
 <img width="293" height="396" alt="image" src="https://github.com/user-attachments/assets/e5e11eb8-c306-48b7-8754-27133c5c6aec" />  
 ## Register.ts  
-Codigo:  <br>
+<br>
 
 ```java
 import { Component, ChangeDetectionStrategy } from '@angular/core';
@@ -207,5 +207,38 @@ export class LoginComponent {
 }
 
 ```  
-El login se va a encargar de validar tanto el correo como la contraseña mediante el AuthService hacia firebase donde si es exitoso lo va redirigir hacia el HOME  
+El login se va a encargar de validar y gestionar tanto el correo como la contraseña mediante el AuthService hacia firebase donde si es exitoso lo va redirigir hacia el HOME  
 ## Home.ts
+<br>
+```java
+import { Component } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { Router } from '@angular/router';
+import { AuthService } from '../../services/auth';
+
+@Component({
+  selector: 'app-home',
+  standalone: true,
+  imports: [CommonModule],
+  templateUrl: './home.html',
+  styleUrls: ['./home.css']
+})
+export class HomeComponent {
+
+  constructor(
+    private authService: AuthService,
+    private router: Router
+  ) {}
+
+  async logout(): Promise<void> {
+    try {
+      await this.authService.logout();
+    } finally {
+      // aunque falle, redirigimos al login
+      this.router.navigate(['/login']);
+    }
+  }
+
+}
+
+```

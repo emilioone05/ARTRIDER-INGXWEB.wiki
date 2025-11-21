@@ -30,8 +30,6 @@ export const environment = {
 
 ## Source/App   
 
-<br>  
-
 [Pages](https://github.com/emilioone05/ARTRIDER-INGXWEB/wiki/Pages)   
 [Services](https://github.com/emilioone05/ARTRIDER-INGXWEB/wiki/Services)  
 

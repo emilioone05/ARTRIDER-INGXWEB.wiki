@@ -144,9 +144,8 @@ export class RegisterComponent {
     }
   }
 }
+```   
 
-
-```  
 El register se va a encargar de recibir ls formularios el cual el usuario va a llenar, despues los valida si son correctos(manejo de errores, si un correo ya esta en uso) y manda al Auth para crear la credenciales en donde se va a enviar el correo y la contraseña, ademas de asignarle su Id, despues los almacena en firestore
 ## Login.ts
 ```java

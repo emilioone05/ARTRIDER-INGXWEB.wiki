@@ -5,7 +5,8 @@ Esta carpeta esta estructurizada por el login el register y el home, los cuales 
 
 <img width="293" height="396" alt="image" src="https://github.com/user-attachments/assets/e5e11eb8-c306-48b7-8754-27133c5c6aec" />  
 ## Register.ts  
-Codigo:  
+Codigo:  <br>
+
 ```java
 import { Component, ChangeDetectionStrategy } from '@angular/core';
 import {
